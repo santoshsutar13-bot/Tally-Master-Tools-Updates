@@ -1,12 +1,13 @@
 {
-  "latest_version": "41.0.21",
-  "release_date": "2026-12-03",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.21/Tally-Master-Tools_Setup.exe",
+  "latest_version": "41.0.22",
+  "release_date": "2026-12-07",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.22/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "\u2728 Added automatic Inclusive of GST mode (Alt+G) in Offline Invoicing for Item and Service entries using the item's dynamic GST % with live Base Rate & Tax preview",
-    "\u2728 Added PAN No field in Quick Party Creation (Alt+C) dialogs across Party Masters and Invoicing with automatic PAN extraction from GSTIN",
-    "\ud83c\udfa8 Redesigned Invoice Print Preview toolbar with responsive multi-row wrapping and left-aligned zoom/close controls for clean display across all screen resolutions",
-    "\ud83d\udc1b Fixed Theme, Watermark, and Layout dropdown widths in Invoice Print Preview so all option names display completely without cutoff",
-    "\ud83d\udc1b Enhanced Poppler PDF engine auto-detection in Bank PDF Converter to support custom D:\\DevTools paths"
+    "\ud83d\uddc4\ufe0f Added Database Storage Manager & Automatic WAL-Safe Backup on Exit \u2014 move or recover tally_v41.db on safe drives/OneDrive/Google Drive (skipping Recovery partitions) with 1-click Restore",
+    "\u2728 Added Single-Active-Window navigation & universal ESC key Back support across all ERP modules and dialogs (only one active window on taskbar)",
+    "\ud83d\ude80 Added instant animated SS Tools Splash Screen with live progress bar and strict Single-Instance Guard to prevent duplicate launches on repeated clicks",
+    "\ud83d\udd14 Improved automatic Update Available detection at startup with retry protection, cache-bypass headers, and live Notification Center refresh",
+    "\ud83d\udc1b Fixed Tax Invoice PDF item table alignment when Part No. column is present so all borders match full invoice width cleanly",
+    "\ud83d\udc1b Fixed '[Errno 13] Permission denied' when saving Invoice/Voucher PDFs & exports by defaulting to user-writable Documents folder with friendly permission error handling"
   ]
 }
