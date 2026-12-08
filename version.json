@@ -1,13 +1,12 @@
 {
-  "latest_version": "41.0.22",
-  "release_date": "2026-12-07",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.22/Tally-Master-Tools_Setup.exe",
+  "latest_version": "41.0.23",
+  "release_date": "2026-12-08",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.23/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "\ud83d\uddc4\ufe0f Added Database Storage Manager & Automatic WAL-Safe Backup on Exit \u2014 move or recover tally_v41.db on safe drives/OneDrive/Google Drive (skipping Recovery partitions) with 1-click Restore",
-    "\u2728 Added Single-Active-Window navigation & universal ESC key Back support across all ERP modules and dialogs (only one active window on taskbar)",
-    "\ud83d\ude80 Added instant animated SS Tools Splash Screen with live progress bar and strict Single-Instance Guard to prevent duplicate launches on repeated clicks",
-    "\ud83d\udd14 Improved automatic Update Available detection at startup with retry protection, cache-bypass headers, and live Notification Center refresh",
-    "\ud83d\udc1b Fixed Tax Invoice PDF item table alignment when Part No. column is present so all borders match full invoice width cleanly",
-    "\ud83d\udc1b Fixed '[Errno 13] Permission denied' when saving Invoice/Voucher PDFs & exports by defaulting to user-writable Documents folder with friendly permission error handling"
+    "\ud83d\udc1b Fixed [issue] in [module/area]",
+    "\u26a1 Improved [area] performance by [X]%",
+    "\ud83c\udfa8 Redesigned [screen/component] for better usability",
+    "\ud83d\udd12 Enhanced [security area] protection",
+    "\ud83d\udce6 Updated [library/component] to version [X]"
   ]
 }
