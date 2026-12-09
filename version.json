@@ -1,16 +1,12 @@
 {
-  "latest_version": "41.0.24",
-  "release_date": "2026-12-08",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.24/Tally-Master-Tools_Setup.exe",
+  "latest_version": "41.0.25",
+  "release_date": "2026-12-10",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.25/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "\u2728 Added Accounts-Only (Without Inventory) Sales, Purchase, Credit Note & Debit Note templates in AI Columnar Extractor \u2014 ideal for CA & GST Consultants",
-    "\u2728 Added Accounts-Only Rate-Wise GST Breakup templates in AI Columnar Extractor (auto-splitting Taxable @ 5%, 12%, 18%, 28% and individual rate-wise CGST/SGST/IGST columns)",
-    "\u2728 Added 1-click \"Export for Voucher Generator (Accounts-Only)\" to create Tally-importable Accounting Invoice Excel files (supports both common and multi-rate Sales/Purchase ledgers)",
-    "\u2728 Added Accounts-Only Mode (Without Inventory) in Tally Sync -> Pull Vouchers to import client vouchers without creating Stock Items",
-    "\u2728 Added GST & Round-Off Ledger Name Mapping with \"Auto-Detect from Tally\" in Tally Sync -> Push to Tally Prime (Output/Input CGST, SGST, IGST per firm)",
-    "\u2728 Added Database Storage & Auto-Backup Protection in Offline ERP Hub (move live DB off C: drive, auto-backup on exit & snapshot restore)",
-    "\ud83d\udc1b Fixed HSN showing N/A in GST & Trading Summary Extractor (added Tally Prime HSN tags + Stock Master & SQL fallback)",
-    "\ud83d\udc1b Fixed per-item GST Rate % & multi-rate CGST/SGST/IGST ledger display in AI Columnar Extractor (handles both Intra-State CGST+SGST & Inter-State IGST Sales/Purchase ledgers)",
-    "\ud83d\udcda Updated Help User Guide Documentation (including new Tally Sync Engine Guide #35, AI Columnar Extractor, GST Extractor & Offline ERP 20-Document/8-PDF-Template updates)"
+    "\ud83d\udc1b Fixed [issue] in [module/area]",
+    "\u26a1 Improved [area] performance by [X]%",
+    "\ud83c\udfa8 Redesigned [screen/component] for better usability",
+    "\ud83d\udd12 Enhanced [security area] protection",
+    "\ud83d\udce6 Updated [library/component] to version [X]"
   ]
 }
