@@ -1,13 +1,14 @@
 {
-  "latest_version": "41.0.26",
-  "release_date": "2026-12-10",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.26/Tally-Master-Tools_Setup.exe",
+  "latest_version": "41.0.27",
+  "release_date": "2026-12-11",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.27/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "\ud83d\uddc4\ufe0f Added Database Storage Manager & Automatic WAL-Safe Backup on Exit \u2014 move or recover tally_v41.db on safe drives/OneDrive/Google Drive (skipping Recovery partitions) with 1-click Restore",
-    "\u2728 Added Single-Active-Window navigation & universal ESC key Back support across all ERP modules and dialogs (only one active window on taskbar)",
-    "\ud83d\ude80 Added instant animated SS Tools Splash Screen with live progress bar and strict Single-Instance Guard to prevent duplicate launches on repeated clicks",
-    "\ud83d\udd14 Improved automatic Update Available detection at startup with retry protection, cache-bypass headers, and live Notification Center refresh",
-    "\ud83d\udc1b Fixed Tax Invoice PDF item table alignment when Part No. column is present so all borders match full invoice width cleanly",
-    "\ud83d\udc1b Fixed '[Errno 13] Permission denied' when saving Invoice/Voucher PDFs & exports by defaulting to user-writable Documents folder with friendly permission error handling"
+    "\ud83d\udd04 Tally Sync Engine & Dynamic GST Routing: Added 'Auto (Dynamic by Rate)' routing for multi-rate GST & Intra/Inter Sales-Purchase ledgers (Push & Pull), TallyPrime 3.0+ TaxUnit/Place of Supply metadata, Voucher Type mapping ('Detect Voucher Types'), Push Date-Range & 4x6 Voucher Filters with Push Guards, full Stock Item creation, automatic Tally Group creation, space-collapsed matching & partial-batch retry isolation",
+    "\ud83d\udce5 Smarter Tally Reverse Sync (Pull): Voucher-scoped TDL-filtered master creation (pulls only missing parties/items from selected vouchers), 'Parties Only (Debtors/Creditors)' option, AFFECTSSTOCK=Yes Sales/Purchase ledger preference, and strict filtering so 'Sales Quotation', 'Sales Order' sub-types & IsOptional drafts never import as Confirmed Sales",
+    "\ud83d\udee1 4-Layer GST HSN/SAC Protection: Digits-only (0-9) keypress guard, 4/6/8-digit save validation with Smart Hard Block for taxable 'Primary' items (while allowing empty '' for 0% Old/Exempt Stock, Unregistered firms & Group-HSN items), plus automatic cleanup of dirty HSN codes on save, startup & Tally push",
+    "\ud83c\udfe6 Bank PDF Converter & Reconciler Upgrades: Added whole-rupee integer column support (e.g. Federal Bank) while preserving 0.00 & negative/Dr running balances (fixing carried-over balance shifts on zero-balance rows), synced selected Tally Bank Ledger on Browse/Import/Post, and added live Running-Balance Integrity ('Bal Math OK' / 'Bal Mismatch') verification",
+    "\u2728 Unified Modern Popup Dialogs Across All Modules: Replaced native message boxes with a uniform 560px aligned popup system featuring color-coded headers, clean 2-column bullet/numbered list alignment, scrollable long summaries, and High-DPI safe action buttons",
+    "\ud83d\udda8  Transparent Signature, Dynamic Round Company Seal & Invoice PDF Polish: Added auto/custom Round Seal and transparent signature rendering across invoices, payment/receipt/JV vouchers & statements, plus aligned Tax Invoice Part No. columns and Documents-folder export fallback",
+    "\ud83d\uddc4  Database Storage Manager, Single-Active-Window & Instant Launch: WAL-safe DB move/restore & auto-backup on exit, universal ESC Back navigation, animated Splash Screen with Single-Instance Guard, and faster startup Update Available checks"
   ]
 }
