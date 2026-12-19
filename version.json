@@ -1,8 +1,25 @@
 {
-  "latest_version": "41.0.34",
+  "latest_version": "41.0.35",
   "release_date": "2026-12-19",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.34/Tally-Master-Tools_Setup.exe",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.35/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "Bug fixes and performance improvements."
+    "\ud83c\udfdb\ufe0f GST Portal GSTIN Auto-Fill: Added 'Fetch GSTIN' with in-app CAPTCHA lookup, Trade/Legal Name preview, and one-click Party Master auto-fill",
+    "\ud83d\udd0d GST HSN/SAC Guide & OTA Sync: Added 205-entry 2025-26 HSN/SAC guide (incl. 40% slab), Brand suggestions & 'Sync GST Rates' OTA updater",
+    "\ud83d\udd3d Global Searchable Dropdowns: Upgraded Combobox lists with instant type-to-filter popups, Indian stock units & Tab/Enter selection",
+    "\ud83d\udd12 GST Rate Lock & Alignment: Auto-locks GST % during billing from Stock Master rates and improved row alignment in Offline Invoicing",
+    "\ud83d\udd24 Smart Auto-UPPERCASE Masters: Persisted default-ON uppercase mode for Party/Stock Masters while preserving emails, units & Tally reserved names",
+    "\ud83d\udd04 Tally Sync & Reverse Sync Upgrades: Added 'Auto (Dynamic by Rate)' ledger routing, TaxUnit/POS metadata, 4x6 voucher filters, scoped master pull & draft exclusion",
+    "\ud83d\udee1\ufe0f 4-Layer HSN/SAC Protection: Digits-only input guard, 4/6/8-digit save validation, Smart Hard Block for taxable Primary items & auto-cleanup",
+    "\ud83c\udfe6 Bank PDF Converter & Reconciler: Added whole-rupee column support, fixed zero/negative running balance shifts & added live 'Bal Math OK' check",
+    "\u2728 Unified Modern Popup System: Replaced native alerts with 560px aligned, scrollable, color-coded dialogs with High-DPI safe buttons",
+    "\ud83e\uddfe Smart Tax Invoice & PDF Polish: Added Additional Charges row & per-HSN apportionment table, CGST/SGST/IGST % boxes, transparent signature & dynamic Round Seal",
+    "\ud83d\uddc4\ufe0f DB Storage Manager & Faster Launch: Added WAL-safe DB move/restore, auto-backup on exit, ESC Back navigation & animated Splash Screen",
+    "\ud83c\udfdb\ufe0f Official NIC E-Invoice & E-Way Bill Hub: Added NIC E-Invoice v1.1 & E-Way Bill JSON generation, Part-A/B Transport dialog, GSP API settings, JSON/ZIP/XLSX response auto-matcher, pre-validation rules & Tax Invoice PDF IRN/Ack/Signed QR strip",
+    "\ud83d\udcca GSTR-1 (Monthly/Quarterly) & QRMP IFF Hub: Added full GSTR-1 & IFF builder with \u20b950L limit monitor, Table 12 Service SAC rules (UQC 'NA', Qty 0), Pre-Filing Validation, CA Review Excel export & Portal JSON diff comparison",
+    "\u26a1 Tally Sync Accounts-Only Mode & 50-Voucher Batching: Added persistent Accounts-Only push mode (consolidating Accounting Invoice lines with GST rate snapping & skipping inventory), 50-voucher batch pushes with single-voucher error isolation, self-healing GSTR-1 tags & faster lightweight unsynced counts",
+    "\ud83d\udd0e Columnar Auto-Complete & F4 Search Dialogs: Upgraded dropdowns to bordered multi-column tables with live keyboard navigation, plus dedicated Stock, Party & Consignee search dialogs and 'All Parties' toggle in Invoicing",
+    "\ud83e\uddfe Offline Invoicing Speed & Smart Aids: Added Barcode Gun scan mode, live Stock badge, Party-wise Last Rate pill ('Click to Apply'), duplicate line-item merge (Yes/No/Cancel), Round-Off support, Unsaved Invoice exit guard & auto shrink-to-fit text boxes with overflow hover tooltips",
+    "\u270f\ufe0f Line-Item Editing & Draft Watermark Safety: Added Edit/Cancel/Duplicate/Move line-item controls, irrevocable Draft watermark enforcement, wider toolbar/input controls & cleaner sequence warning dialog",
+    "\ud83d\udee1\ufe0f Escape Navigation & Layout Fix: Fixed parent window canvas collapse when pressing Esc to return from Party/Stock Masters while maximized"
   ]
 }
