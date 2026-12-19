@@ -1,12 +1,8 @@
 {
-  "latest_version": "41.0.32",
-  "release_date": "2026-12-18",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.32/Tally-Master-Tools_Setup.exe",
+  "latest_version": "41.0.34",
+  "release_date": "2026-12-19",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.34/Tally-Master-Tools_Setup.exe",
   "changelog": [
-    "\ud83d\udc1b Fixed [issue] in [module/area]",
-    "\u26a1 Improved [area] performance by [X]%",
-    "\ud83c\udfa8 Redesigned [screen/component] for better usability",
-    "\ud83d\udd12 Enhanced [security area] protection",
-    "\ud83d\udce6 Updated [library/component] to version [X]"
+    "Bug fixes and performance improvements."
   ]
 }
