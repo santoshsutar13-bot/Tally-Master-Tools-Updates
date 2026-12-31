@@ -1,7 +1,7 @@
 {
-  "latest_version": "41.0.38",
+  "latest_version": "41.0.39",
   "release_date": "2026-12-31",
-  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.38/Tally-Master-Tools_Setup.exe",
+  "download_url": "https://github.com/santoshsutar13-bot/Tally-Master-Tools-Updates/releases/download/v41.0.39/Tally-Master-Tools_Setup.exe",
   "changelog": [
     "[UI/UX] Offline Invoicing now fits completely on 1366x768 and 1280x720 screens without vertical scrolling (compact header, auto-hiding scrollbars, balanced 4-row Invoice Totals card, and single-row action buttons).",
     "[UI/UX] Widened Party, Consignee, and Stock Item F4 search dialogs so all columns (including Type and Group) are clearly visible without clipping.",
@@ -10,6 +10,13 @@
     "[Bug Fix] Fixed F4 shortcut to work across the entire Create Invoice tab, auto-hide open autocomplete popups before opening the modal, and fixed multi-company party lookup isolation.",
     "[Feature] Pre-filled already-typed search text automatically when pressing F4 in both Party (Bill To) and Stock Item fields (opens unfiltered when an exact name is already selected).",
     "[Feature] Added \"Lock Active Firm to Default Company\" option in Manage Companies to prevent accidental company switching across Offline ERP Hub, Invoicing, Party Masters, Stock Masters, and Reports.",
-    "[Security] Synced \"Set Default\" with Active Company across all ERP modules and ensured locked company dropdowns stay disabled with clear readable styling."
+    "[Security] Synced \"Set Default\" with Active Company across all ERP modules and ensured locked company dropdowns stay disabled with clear readable styling.",
+    "[Feature] Added auto-generated 3-sheet Excel Table template (Serial_IMEI_Batch_Bulk_Paste_Template.xlsx) with Dual_IMEI_Mobile, Pharma_Batch_Expiry, and Computer_Serial_MAC sheets, Column A Stock Item Name, TEXT (@) formatting for IMEI/Serial/Batch/Dates, Luhn-valid sample IMEIs, proper row heights/column widths, and automatic startup creation/backup via initialize_templates().",
+    "[Feature] Added \"Open Template\" and 1-Click \"Fetch Template\" (Excel Auto-Fetch) buttons in both Serial/IMEI and Batch/Lot entry dialogs to auto-select the right sheet, filter rows by current Stock Item Name, safely read locked Excel files, and run duplicate/Luhn/expiry validation.",
+    "[Feature] Added smart manual Bulk Copy-Paste handling that auto-strips Column A (Stock Item Name) and pasted headers, skips rows of other items, and preserves Secondary/MAC and Notes columns even in SERIAL mode.",
+    "[Feature] Added Edit (with double-click) and multi-select Delete (Ctrl+A / Delete key) inside the Serial / IMEI / Batch Lookup dialog, with duplicate guards, automatic IN_STOCK/EXHAUSTED status syncing for batches, warranty recalculation, and protection blocking deletion of SOLD/invoice-linked records.",
+    "[UI/UX] Updated Serial / IMEI / Batch Lookup dialog to auto-load the currently selected Stock Item's records on open (or all company records when empty), added a \"Show All\" button with live record count, and auto-refreshed both Search and Near-Expiry tabs after edits/deletions.",
+    "[Bug Fix] Fixed Serial mode Fetch Template and manual paste dropping Secondary (MAC Address) and Notes values, and improved duplicate validation alerts to explicitly report Secondary/MAC/IMEI2 collisions with the conflicting primary serial number.",
+    "[Bug Fix] Fixed ghost OPENING serial/batch records lingering after soft-deleting stock items (single or bulk) and causing false Duplicate Serial/IMEI errors on re-entry, while preserving SOLD and invoice-linked history."
   ]
 }
